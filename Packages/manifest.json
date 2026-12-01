@@ -1,5 +1,6 @@
 {
   "dependencies": {
+    "com.puniture.jscholarutils": "https://github.com/jscholar/unity-utils.git#v0.1.1",
     "com.unity.animation.rigging": "6.6.0",
     "com.unity.cinemachine": "6.6.0",
     "com.unity.collab-proxy": "2.14.0",

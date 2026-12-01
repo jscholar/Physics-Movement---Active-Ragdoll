@@ -1,5 +1,14 @@
 {
   "dependencies": {
+    "com.puniture.jscholarutils": {
+      "version": "https://github.com/jscholar/unity-utils.git#v0.1.1",
+      "depth": 0,
+      "source": "git",
+      "dependencies": {
+        "com.unity.test-framework": "1.6.0"
+      },
+      "hash": "0ade62d0420f1583492d45140dcfc2b6205d6889"
+    },
     "com.unity.animation.rigging": {
       "version": "6.6.0",
       "depth": 0,
