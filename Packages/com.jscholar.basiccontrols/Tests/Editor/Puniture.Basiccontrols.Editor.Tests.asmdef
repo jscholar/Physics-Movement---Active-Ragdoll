@@ -1,0 +1,14 @@
+{
+    "name": "Puniture.Basiccontrols.Editor.Tests",
+    "references": [
+        "Puniture.Basiccontrols.Editor",
+        "Puniture.Basiccontrols"
+    ],
+    "optionalUnityReferences": [
+        "TestAssemblies"
+    ],
+    "includePlatforms": [
+        "Editor"
+    ],
+    "excludePlatforms": []
+}

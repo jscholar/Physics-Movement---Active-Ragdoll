@@ -1,0 +1,10 @@
+{
+    "name": "Puniture.Basiccontrols.Editor",
+    "references": [
+      "Puniture.Basiccontrols"
+    ],
+    "includePlatforms": [
+        "Editor"
+    ],
+    "excludePlatforms": []
+}

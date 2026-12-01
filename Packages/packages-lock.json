@@ -1,5 +1,13 @@
 {
   "dependencies": {
+    "com.jscholar.basiccontrols": {
+      "version": "file:com.jscholar.basiccontrols",
+      "depth": 0,
+      "source": "embedded",
+      "dependencies": {
+        "com.unity.test-framework": "1.6.0"
+      }
+    },
     "com.puniture.jscholarutils": {
       "version": "https://github.com/jscholar/unity-utils.git#v0.1.1",
       "depth": 0,
