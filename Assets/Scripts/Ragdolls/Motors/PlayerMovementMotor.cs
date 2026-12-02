@@ -12,7 +12,10 @@ public class PlayerMovementMotor : RagdollMotor
 
     public override void FixedUpdateMotor(RagdollContext context, MotorOutput output)
     {
-        Vector3 IntentVector = IntentToCameraRelativeVector(context);
+        Camera movementCamera = cam ? cam : Camera.main;
+        if (!context.inputRouter || !movementCamera) return;
+
+        Vector3 IntentVector = IntentToCameraRelativeVector(context, movementCamera);
         Vector3 horizontalVelocity = GetHorizontalVelocity(context);
         Vector3 errorVector = IntentVector * locoChar.maxSpeed - horizontalVelocity;
 
@@ -25,7 +28,7 @@ public class PlayerMovementMotor : RagdollMotor
         output.locomotiveForce += steeringForce;
     }
 
-    private Vector3 IntentToCameraRelativeVector(RagdollContext context)
+    private Vector3 IntentToCameraRelativeVector(RagdollContext context, Camera movementCamera)
     {
         PlayerInputRouter inputRouter = context.inputRouter;
 
@@ -34,7 +37,7 @@ public class PlayerMovementMotor : RagdollMotor
             0,
             inputRouter.CurrentPlayerMoveIntent.moveDir.y);
 
-        Vector3 forward = cam.transform.forward;
+        Vector3 forward = movementCamera.transform.forward;
         forward.y = 0;
 
         Vector3 localDir = Quaternion.FromToRotation(Vector3.forward, forward.normalized) * absoluteDir;

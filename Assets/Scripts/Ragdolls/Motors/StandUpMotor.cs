@@ -1,5 +1,9 @@
 using UnityEngine;
 
+/**
+ * Applies an upward force to the root rigidbody to keep the ragdoll standing up.
+ * Not to be confused with `UprightMotor` which applies torque to orient RB's upright.
+ */
 public class StandUpMotor : RagdollMotor
 {
     [SerializeField]
@@ -7,6 +11,7 @@ public class StandUpMotor : RagdollMotor
 
     public override void FixedUpdateMotor(RagdollContext context, MotorOutput output)
     {
+        if (!characteristic) return;
         if (!Physics.Raycast(
             context.rootRigidBody.position,
             Vector3.down,

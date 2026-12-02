@@ -33,6 +33,7 @@ public class JumpMotor : RagdollMotor
 
     private bool IsCanJump(RagdollContext ragdoll)
     {
+        if (!ragdoll.inputRouter) return false;
         bool jumpPressed = ragdoll.inputRouter.CurrentPlayerMoveIntent.jumpPressed;
         if (!jumpPressed) return false;
 

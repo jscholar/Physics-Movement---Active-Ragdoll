@@ -1,4 +1,3 @@
-using UnityEditor;
 using UnityEngine;
 
 /**
@@ -11,6 +10,10 @@ public class RagdollGhost : MonoBehaviour
     public Transform RagdollModelRoot { get => ragdollModelRoot; private set => ragdollModelRoot = value; }
 
     [SerializeField]
-    private Transform ghostRigRoot;
-    public Transform GhostRigRoot { get => ghostRigRoot; set => ghostRigRoot = value; }
+    private Transform ghostRigWrapper;
+    public Transform GhostRigRoot { get => ghostRigWrapper; set => ghostRigWrapper = value; }
+
+    [SerializeField]
+    private Transform physicsRigRoot;
+    public Transform PhysicsRigRoot { get => physicsRigRoot; set => physicsRigRoot = value; }
 }

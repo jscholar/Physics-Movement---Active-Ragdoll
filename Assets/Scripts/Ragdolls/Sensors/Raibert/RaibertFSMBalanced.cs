@@ -9,7 +9,6 @@ public class RaibertFSMBalanced : RaibertFSMState
         Vector3 footCoMGround = Vector3.ProjectOnPlane((raibertContext.leftFoot.position + raibertContext.rightFoot.position) * 0.5f, Vector3.up);
         ragdollContext.readingStore.TryGet<CoMReading>(out CoMReading com);
         Vector3 comGround = Vector3.ProjectOnPlane(com.value, Vector3.up);
-        _debugCoMGround = comGround;
 
         // We'll do a simple distance check along the XZ plane. Can potentially improve by factoring in moment of inertia in the future?
         float distanceXZ = (footCoMGround - comGround).magnitude;

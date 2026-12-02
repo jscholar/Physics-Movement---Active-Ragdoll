@@ -8,55 +8,63 @@ public struct RaibertContext
     public Transform rightFoot;
     public Transform leftFootTarget;
     public Transform rightFootTarget;
-
-    [SerializeField]
     public RaibertCharacteristicSO characteristicSO;
 }
 
-/**
- * Finds desired contact points for a Raibert-style balancer.
- */
 public class RaibertBalancerSensor : RagdollSensor
 {
     [SerializeField]
     private RaibertContext raibertContext;
 
-    [SerializeField] // Debugging
+    [SerializeField]
     private BalanceState currentState;
+
     private RaibertFSMState raibertFSM;
-    
-    
-    public void Start()
-    {
-        raibertFSM = new RaibertFSMBalanced();
-    }
+    private Vector3 leftTargetPosition;
+    private Vector3 rightTargetPosition;
+
+    public bool TargetsInitialized => raibertFSM != null;
+    public Vector3 LeftTargetPosition => leftTargetPosition;
+    public Vector3 RightTargetPosition => rightTargetPosition;
 
     public override void GetReading(RagdollContext context)
     {
-        var reading = context.readingStore.GetOrCreate<RaibertSensorReading>();
+        if (!isActiveAndEnabled || !context.rootRigidBody || !raibertContext.characteristicSO
+            || !raibertContext.leftFoot || !raibertContext.rightFoot
+            || !raibertContext.leftFootTarget || !raibertContext.rightFootTarget
+            || !context.readingStore.TryGet<CoMReading>(out _)) {
+            return;
+        }
+
+        if (!TargetsInitialized) {
+            raibertFSM = new RaibertFSMBalanced();
+            currentState = BalanceState.Balanced;
+            leftTargetPosition = raibertContext.leftFoot.position;
+            rightTargetPosition = raibertContext.rightFoot.position;
+        }
+
+        // Restore the world-space targets before evaluation because their parents can move.
+        raibertContext.leftFootTarget.position = leftTargetPosition;
+        raibertContext.rightFootTarget.position = rightTargetPosition;
         var state = raibertFSM.Execute(context, raibertContext);
+        leftTargetPosition = raibertContext.leftFootTarget.position;
+        rightTargetPosition = raibertContext.rightFootTarget.position;
 
         if (state != currentState) {
             currentState = state;
-            switch (state) {
-                case BalanceState.Balanced:
-                    raibertFSM = new RaibertFSMBalanced();
-                    break;
-                case BalanceState.Unbalanced:
-                    raibertFSM = new RaibertFSMUnbalanced();
-                    break;
-            }
+            raibertFSM = state == BalanceState.Unbalanced ? new RaibertFSMUnbalanced() : new RaibertFSMBalanced();
             raibertFSM.OnEnter(context, raibertContext);
         }
+
+        context.readingStore.GetOrCreate<RaibertSensorReading>().balanceState = currentState;
     }
 
     private void OnDrawGizmos()
     {
-        // Balance State
+        if (!TargetsInitialized) return;
         Gizmos.color = Color.green;
-        Gizmos.DrawWireSphere(raibertContext.leftFootTarget.position, 0.1f);
-
+        Gizmos.DrawWireSphere(leftTargetPosition, 0.1f);
         Gizmos.color = Color.blue;
-        Gizmos.DrawWireSphere(raibertContext.rightFootTarget.position, 0.1f);
+        Gizmos.DrawWireSphere(rightTargetPosition, 0.1f);
     }
 }

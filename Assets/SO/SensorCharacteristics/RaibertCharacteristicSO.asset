@@ -12,6 +12,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 5e29c296e6f7e5b44b8856e27c1f4683, type: 3}
   m_Name: RaibertCharacteristicSO
   m_EditorClassIdentifier: Assembly-CSharp::RaibertCharacteristicSO
-  stepHeight: 0.2
-  stepInterval: 0.5
+  stepHeight: 0.25
+  stepInterval: 0.35
   unbalancedDistanceThreshold: 0.3
+  stepOvercompensation: 1.54
+  strideLength: 0.5
