@@ -365,28 +365,6 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!1 &57993484 stripped
-GameObject:
-  m_CorrespondingSourceObject: {fileID: 1836060373091360993, guid: 23cbb6132fe1c464a99cb20e22060b08, type: 3}
-  m_PrefabInstance: {fileID: 256466959734867692}
-  m_PrefabAsset: {fileID: 0}
---- !u!114 &57993497
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 57993484}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: a3a04f5d7122a0f4cb865e4d42d614f9, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::FaceCameraMotor
-  cam: {fileID: 963194227}
-  kp: 120
-  kd: 25
-  maxTorque: 250
-  deadZoneDeg: 2
 --- !u!1 &507790759
 GameObject:
   m_ObjectHideFlags: 0
@@ -939,10 +917,22 @@ PrefabInstance:
       propertyPath: m_Constraints
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 3135514909789364381, guid: 23cbb6132fe1c464a99cb20e22060b08, type: 3}
+      propertyPath: m_Data.m_Hint
+      value: 
+      objectReference: {fileID: 732018776}
+    - target: {fileID: 4849507656529572654, guid: 23cbb6132fe1c464a99cb20e22060b08, type: 3}
+      propertyPath: cam
+      value: 
+      objectReference: {fileID: 963194227}
     - target: {fileID: 5085078589591410793, guid: 23cbb6132fe1c464a99cb20e22060b08, type: 3}
       propertyPath: cam
       value: 
       objectReference: {fileID: 963194227}
+    - target: {fileID: 5372179062861085139, guid: 23cbb6132fe1c464a99cb20e22060b08, type: 3}
+      propertyPath: m_Data.m_Hint
+      value: 
+      objectReference: {fileID: 732018776}
     - target: {fileID: 6375970522619674997, guid: 23cbb6132fe1c464a99cb20e22060b08, type: 3}
       propertyPath: inputRouter
       value: 
@@ -994,10 +984,7 @@ PrefabInstance:
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents:
-    - targetCorrespondingSourceObject: {fileID: 1836060373091360993, guid: 23cbb6132fe1c464a99cb20e22060b08, type: 3}
-      insertIndex: -1
-      addedObject: {fileID: 57993497}
+    m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 23cbb6132fe1c464a99cb20e22060b08, type: 3}
 --- !u!1001 &7277646804929998291
 PrefabInstance:

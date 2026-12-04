@@ -2091,6 +2091,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PlayerMovementMotor
   locoChar: {fileID: 11400000, guid: 585c9f8d2cf5c344ab2b45684c7bafad, type: 2}
+  cam: {fileID: 0}
 --- !u!114 &759380897813024476
 MonoBehaviour:
   m_ObjectHideFlags: 0
