@@ -100,3 +100,7 @@ InitTestScene*.unity*
 
 # Auto-generated InputAction
 /[Aa]ssets/Control/InputActions.cs*
+
+# Unity scene recovery
+/[Aa]ssets/_Recovery/
+/[Aa]ssets/_Recovery.meta
