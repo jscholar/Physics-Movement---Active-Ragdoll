@@ -1,0 +1,148 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1001 &2634291138955434583
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: 6891188723948655745, guid: af83cd02da28d474d9440ecdeb82dc2d, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 4.4984694
+      objectReference: {fileID: 0}
+    - target: {fileID: 6891188723948655745, guid: af83cd02da28d474d9440ecdeb82dc2d, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0.00000011920929
+      objectReference: {fileID: 0}
+    - target: {fileID: 6891188723948655745, guid: af83cd02da28d474d9440ecdeb82dc2d, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 9.286137
+      objectReference: {fileID: 0}
+    - target: {fileID: 6891188723948655745, guid: af83cd02da28d474d9440ecdeb82dc2d, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 6891188723948655745, guid: af83cd02da28d474d9440ecdeb82dc2d, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6891188723948655745, guid: af83cd02da28d474d9440ecdeb82dc2d, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6891188723948655745, guid: af83cd02da28d474d9440ecdeb82dc2d, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6891188723948655745, guid: af83cd02da28d474d9440ecdeb82dc2d, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6891188723948655745, guid: af83cd02da28d474d9440ecdeb82dc2d, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6891188723948655745, guid: af83cd02da28d474d9440ecdeb82dc2d, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6891188723948751009, guid: af83cd02da28d474d9440ecdeb82dc2d, type: 3}
+      propertyPath: m_Name
+      value: Ragdoll_BoxUnityChan V5 - Rerooting
+      objectReference: {fileID: 0}
+    m_RemovedComponents:
+    - {fileID: 1872205031850787797, guid: af83cd02da28d474d9440ecdeb82dc2d, type: 3}
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 6891188723948751009, guid: af83cd02da28d474d9440ecdeb82dc2d, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 4459849775585382609}
+    - targetCorrespondingSourceObject: {fileID: 6891188723948751009, guid: af83cd02da28d474d9440ecdeb82dc2d, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 9142860849910039834}
+    - targetCorrespondingSourceObject: {fileID: 6891188723948751009, guid: af83cd02da28d474d9440ecdeb82dc2d, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 2826221042405786327}
+    - targetCorrespondingSourceObject: {fileID: 6891188723948751009, guid: af83cd02da28d474d9440ecdeb82dc2d, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1799299697388944794}
+  m_SourcePrefab: {fileID: 100100000, guid: af83cd02da28d474d9440ecdeb82dc2d, type: 3}
+--- !u!153 &5266394947498380035 stripped
+ConfigurableJoint:
+  m_CorrespondingSourceObject: {fileID: 7897941109906100564, guid: af83cd02da28d474d9440ecdeb82dc2d, type: 3}
+  m_PrefabInstance: {fileID: 2634291138955434583}
+  m_PrefabAsset: {fileID: 0}
+--- !u!54 &5424083904975830921 stripped
+Rigidbody:
+  m_CorrespondingSourceObject: {fileID: 8054923536795084254, guid: af83cd02da28d474d9440ecdeb82dc2d, type: 3}
+  m_PrefabInstance: {fileID: 2634291138955434583}
+  m_PrefabAsset: {fileID: 0}
+--- !u!54 &6646939233359448040 stripped
+Rigidbody:
+  m_CorrespondingSourceObject: {fileID: 8696536442435444159, guid: af83cd02da28d474d9440ecdeb82dc2d, type: 3}
+  m_PrefabInstance: {fileID: 2634291138955434583}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1 &8875621210810045174 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 6891188723948751009, guid: af83cd02da28d474d9440ecdeb82dc2d, type: 3}
+  m_PrefabInstance: {fileID: 2634291138955434583}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &4459849775585382609
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8875621210810045174}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 34716b196da1a6543a3a8ed566d4936c, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::RagdollController
+  inputRouter: {fileID: 0}
+  rootRigidbody: {fileID: 6646939233359448040}
+  ragdollCharacteristic: {fileID: 11400000, guid: 2a0398bf5b25a7243a3f494e8c676da1, type: 2}
+--- !u!114 &9142860849910039834
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8875621210810045174}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b945dd45adaf17b439f14e73972af4c8, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::JumpMotor
+--- !u!114 &2826221042405786327
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8875621210810045174}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 624c6f6af50fad649a7a6af8dc43ac82, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::JointStabilizerMotor
+  joints:
+  - _debugName: Spine-Pelvis Joint
+    joint: {fileID: 5266394947498380035}
+    rb: {fileID: 5424083904975830921}
+    characteristicSO: {fileID: 11400000, guid: 9b041a1e1fa29974189a1bfdde918f8c, type: 2}
+--- !u!114 &1799299697388944794
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8875621210810045174}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5b6504b24eb655745a42e93c9f6c8078, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::StandUpMotor
